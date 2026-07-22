@@ -42,3 +42,6 @@ jest-test-results.json
 turbo/
 .vercel
 .env*
+
+.vercel
+.env*
